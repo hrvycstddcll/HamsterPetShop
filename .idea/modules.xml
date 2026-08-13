@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/Inventory System.iml" filepath="$PROJECT_DIR$/.idea/Inventory System.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/HamsterPetShop.iml" filepath="$PROJECT_DIR$/.idea/HamsterPetShop.iml" />
+>>>>>>> 27b8b6b672cb9b12f625b1790b4b98e500717871
     </modules>
   </component>
 </project>
